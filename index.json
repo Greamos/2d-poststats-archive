@@ -1,0 +1,118 @@
+{
+ "what": "parsed Deadlock post-game artifacts, mirrored from the 2d-poststats helper",
+ "read": "matches/<id>/demo.json names each family; its artifact paths are relative to that folder",
+ "generated": "2026-12-16T04:41:13Z",
+ "matches": [
+  {
+   "id": 138743283,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2208373
+  },
+  {
+   "id": 144979883,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 744657
+  },
+  {
+   "id": 144979884,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2835023
+  },
+  {
+   "id": 150000001,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 1165959
+  },
+  {
+   "id": 150441671,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 1239101
+  },
+  {
+   "id": 150454911,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2405291
+  },
+  {
+   "id": 150507759,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2774382
+  },
+  {
+   "id": 150638329,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 1885134
+  },
+  {
+   "id": 151579166,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2950568
+  },
+  {
+   "id": 154386020,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2489519
+  },
+  {
+   "id": 154432237,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2172567
+  },
+  {
+   "id": 154508649,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 3078047
+  },
+  {
+   "id": 154788529,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2663870
+  },
+  {
+   "id": 154836467,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2054706
+  },
+  {
+   "id": 154939578,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2437939
+  },
+  {
+   "id": 154962556,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2328340
+  },
+  {
+   "id": 154984148,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 3242207
+  },
+  {
+   "id": 155112223,
+   "stamp": "dm3",
+   "families": 13,
+   "bytes": 2226611
+  }
+ ],
+ "failed": [
+  155135287
+ ]
+}
